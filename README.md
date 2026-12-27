@@ -14,6 +14,10 @@ Built using **FastAPI**, **Groq GPT-OSS-120B**, **Pydantic**, and a responsive *
 
 ---
 
+![Resume Intelligence Platform home page](docs/images/home.png)
+
+---
+
 ## 📌 Features
 
 - 📄 Upload PDF resumes
